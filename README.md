@@ -14,7 +14,9 @@ A static collection of interactive English lessons. Learners can answer question
 
 ## How it works
 
-All seven existing lessons already use the shared system: their material lives in `lessons.js`, and `lesson.html` and `lesson.js` display and run them. The home page reads `LESSONS` from `lessons.js` and builds its list automatically. A lesson link opens `lesson.html?id=7` (for example); the shared viewer finds that ID in the catalog and renders its content. The final task is teacher-reviewed writing; preceding tasks are multiple-choice activities. The viewer handles different numbers of tasks and questions.
+All eight existing lessons use the shared system: their material lives in `lessons.js`, and `lesson.html` and `lesson.js` display and run them. The home page reads `LESSONS` from `lessons.js` and builds its list automatically. A lesson link opens `lesson.html?id=8` (for example); the shared viewer finds that ID in the catalog and renders its content. The final task is teacher-reviewed writing; preceding tasks are multiple-choice activities. The viewer handles different numbers of tasks and questions.
+
+Lesson 8 reviews the Second Conditional at B2 level. Its teaching note includes a responsive meaning diagram and red, struck-through mistakes. The four tasks cover basic form, concept-checking questions, contextual responses and teacher-reviewed writing. To publish this addition, upload both `lessons.js` and `style.css`; this README update is documentation only.
 
 Progress and teacher reviews are stored in the learner's browser, tied to the site's origin and the lesson ID. They are not stored in the GitHub repository or synchronized between devices. The Markdown export includes saved attempts and drafts, answer keys, explanations, and available teacher feedback. Native file sharing is used where supported; otherwise the file is downloaded.
 
@@ -29,4 +31,3 @@ In `lessons.js`, add an object to the `LESSONS` array, using an existing lesson 
 3. Test the lesson, including answer checking and writing review, before pushing it.
 
 If a lesson needs a new type of activity or a change to the shared design, update the relevant shared code or styles too.
-
