@@ -2032,5 +2032,112 @@ const LESSONS = [
         ]
       }
     ]
+  },
+  {
+    id: 8,
+    title: "Second Conditional",
+    description: "Imagine a different present or future · B2",
+    intro: `<div class="lesson-intro"><p class="kicker">Lesson 08 / Grammar review / B2</p><h1>Second Conditional</h1><p class="lead">Imagine a different present or future, explore possibilities and give advice.</p><p class="muted">Progress is saved in this browser. Your teacher reviews your writing here on the same browser.</p></div>
+<section class="conditional-teaching" aria-labelledby="teaching-heading">
+<h2 id="teaching-heading">Teaching: the Second Conditional</h2>
+<p class="meaning-example"><strong>If I had more free time, I would learn to play the piano.</strong></p>
+<p>The speaker is imagining a different situation: they don’t have much free time now, so learning the piano is imagined as a possible result.</p>
+<section aria-labelledby="form-heading"><h3 id="form-heading">1. Form</h3>
+<p class="conditional-form"><strong>If + past simple</strong><span aria-hidden="true"> → </span><strong>would + base form of the verb</strong></p>
+<div class="conditional-grid"><article><h4>Condition → imagined result</h4><p>If I <strong>had</strong> more free time, I <strong>would learn</strong> to play the piano.</p><p>If she <strong>lived</strong> closer, she <strong>would visit</strong> more often.</p><p>If we <strong>left</strong> earlier, we <strong>would avoid</strong> the traffic.</p></article><article><h4>Either order works</h4><p><strong>If I had more free time,</strong> I would learn to play the piano.</p><p>I would learn to play the piano <strong>if I had more free time.</strong></p><p>Use a comma when the <em>if</em> clause comes first. You don’t normally need one when it comes second.</p></article></div>
+<h4>Negative and question forms</h4><ul><li>If I <strong>didn’t have</strong> to work tomorrow, I <strong>would join</strong> you.</li><li>If the tickets <strong>weren’t</strong> so expensive, we <strong>wouldn’t hesitate</strong> to go.</li><li><strong>What would you do</strong> if you <strong>found</strong> a wallet on the street?</li><li><strong>Would you move</strong> abroad if you <strong>had</strong> the opportunity?</li></ul><p>In speech and informal writing, <strong>would</strong> is often shortened to <strong>’d</strong>: <em>I’d, you’d, she’d, we’d, they’d.</em></p></section>
+<section aria-labelledby="meaning-heading"><h3 id="meaning-heading">2. Meaning</h3><p>We use the second conditional to imagine a present or future situation that the speaker sees as <strong>unreal, unlikely or simply hypothetical.</strong></p>
+<div class="conditional-grid"><article><h4>A different present</h4><p class="meaning-example">If I knew her number, I would call her.</p><p>The speaker probably doesn’t know her number now. They are imagining what they would do in a different situation.</p><p class="meaning-example">If this flat had a balcony, it would be perfect.</p><p>The flat doesn’t have a balcony. The speaker is imagining a change to the present situation.</p></article><article><h4>An imagined future</h4><p class="meaning-example">If I won a scholarship, I would study abroad.</p><p>Winning a scholarship is a future possibility, but the speaker presents it as hypothetical rather than as a plan they expect to happen.</p><p class="meaning-example">If your company offered you a job in another country, would you accept it?</p><p>This is an imagined future situation. The speaker wants to know what the other person would do.</p></article></div>
+<h4>The past form does not usually mean past time</h4><p>Here, the past simple often creates <strong>distance from reality</strong>, rather than referring to the past.</p>
+<figure class="conditional-diagram" aria-labelledby="diagram-caption"><div class="conditional-reality"><span class="kicker">Reality · now</span><p>I don’t have a bicycle.</p></div><p class="conditional-imagine">Imagine a different situation:</p><div class="conditional-flow"><div><span class="kicker">Hypothetical condition · now</span><p>If I <strong>had</strong> a bicycle,</p></div><span class="conditional-arrow" aria-hidden="true">→</span><div><span class="kicker">Imagined result · now or future</span><p>I <strong>would cycle</strong> to work.</p></div></div><figcaption id="diagram-caption">“Had” describes an imagined situation now; “would cycle” describes what the speaker imagines would happen.</figcaption></figure></section>
+<section aria-labelledby="were-heading"><h3 id="were-heading">3. Were and was</h3><p>With the verb <strong>be</strong>, you will often see <strong>were</strong> after every subject:</p><p class="meaning-example">If I <strong>were</strong> taller, I would play basketball.<br>If he <strong>were</strong> here, he would know what to do.</p><p><strong>If I was</strong> and <strong>if he was</strong> are also common in informal speech. However, <strong>were</strong> is generally preferred in formal English and is especially common in this advice expression:</p><p class="meaning-example"><strong>If I were you, I would talk to your manager.</strong></p><p>We imagine being in the other person’s situation to give advice.</p></section>
+<section aria-labelledby="modals-heading"><h3 id="modals-heading">4. Would, could and might</h3><p>You can use <strong>could</strong> or <strong>might</strong> instead of <strong>would</strong> to express a different meaning.</p><div class="conditional-grid conditional-modals"><article><h4>Would: imagined result</h4><p>If I spoke Italian, I <strong>would work</strong> in Rome.</p></article><article><h4>Could: ability or opportunity</h4><p>If I spoke Italian, I <strong>could work</strong> in Rome.</p></article><article><h4>Might: less certain result</h4><p>If I spoke Italian, I <strong>might work</strong> in Rome.</p></article></div></section>
+<section aria-labelledby="contrast-heading"><h3 id="contrast-heading">5. First or second conditional?</h3><p>Both can refer to the future. The choice depends on how the speaker sees the situation.</p><div class="conditional-grid"><article><h4>First conditional</h4><p class="meaning-example">If I <strong>get</strong> the job, I <strong>will move</strong> to London.</p><p>The speaker treats getting the job as a real possibility.</p></article><article><h4>Second conditional</h4><p class="meaning-example">If I <strong>got</strong> the job, I <strong>would move</strong> to London.</p><p>The speaker presents getting the job more hypothetically or with more distance.</p></article></div><p>The second sentence doesn’t necessarily mean the speaker has no chance. It shows how they are <em>thinking about</em> the possibility.</p></section>
+<section aria-labelledby="mistakes-heading"><h3 id="mistakes-heading">6. Common mistakes</h3><div class="conditional-mistakes"><article><h4>Use the past simple in the if clause</h4><p><span class="sr-only">Incorrect: </span><del>If I would have more time, I would read more.</del></p><p><strong>Correct:</strong> If I <strong>had</strong> more time, I would read more.</p></article><article><h4>Use the base verb after would</h4><p><span class="sr-only">Incorrect: </span><del>If she knew the answer, she would tells us.</del></p><p><strong>Correct:</strong> If she knew the answer, she would <strong>tell</strong> us.</p></article><article><h4>Keep the hypothetical pattern consistent</h4><p><span class="sr-only">Incorrect: </span><del>If I will see him, I would ask.</del></p><p><strong>Correct:</strong> If I <strong>saw</strong> him, I would ask.</p></article></div><p>In the standard second conditional, use the <strong>past simple</strong> in the <em>if</em> clause and the <strong>base verb</strong> after <em>would</em>.</p></section></section>`,
+    tasks: [
+      {
+        title: "Build the basic form",
+        intro: "Choose the forms that complete each second conditional. Each choice earns one point.",
+        items: [
+          {prompt: "If I ___ a longer holiday, I ___ around Japan.", parts: [
+            {label: "Condition", options: ["would have", "had", "have"], answer: 1, explanation: "Use the past simple, had, for this hypothetical condition."},
+            {label: "Result", options: ["would travelled", "will travel", "would travel"], answer: 2, explanation: "Use would + base verb: would travel."}
+          ]},
+          {prompt: "What ___ if you ___ a phone on a train?", parts: [
+            {label: "Question", options: ["would you do", "you would do", "would you did"], answer: 0, explanation: "Put would before the subject and use the base verb do."},
+            {label: "Condition", options: ["would find", "found", "find"], answer: 1, explanation: "Found is the past simple of find. The situation is hypothetical."}
+          ]},
+          {prompt: "If she ___ so busy, she ___ us for dinner.", parts: [
+            {label: "Condition", options: ["wouldn’t be", "isn’t", "weren’t"], answer: 2, explanation: "Weren’t fits this hypothetical condition. Wasn’t is also common in informal English, but is not among these options."},
+            {label: "Result", options: ["would join", "would joins", "would joined"], answer: 0, explanation: "Use the base verb join after would, with no -s or -ed."}
+          ]},
+          {prompt: "If we ___ near the sea, we ___ swimming every day.", parts: [
+            {label: "Condition", options: ["live", "would live", "lived"], answer: 2, explanation: "Lived presents living near the sea as an imagined situation."},
+            {label: "Result: an opportunity", options: ["could went", "could go", "could to go"], answer: 1, explanation: "Could + base verb expresses an imagined opportunity: could go."}
+          ]},
+          {prompt: "If I ___ you, I ___ for more information.", parts: [
+            {label: "Condition", options: ["were", "am", "would be"], answer: 0, explanation: "If I were you is a common expression for giving advice."},
+            {label: "Result", options: ["would asked", "will ask", "would ask"], answer: 2, explanation: "Would ask gives advice from an imagined position."}
+          ]}
+        ]
+      },
+      {
+        title: "Check the meaning",
+        intro: "Answer these concept-checking questions. Focus on time, reality and the speaker’s attitude.",
+        items: [
+          {prompt: "“If I knew her number, I would call her.”", parts: [
+            {label: "Does knew refer to past time here?", options: ["Yes, this is a finished past event.", "No, it describes an imagined situation now.", "Yes, the call happened yesterday."], answer: 1, explanation: "The past form creates distance from reality. The speaker is imagining knowing the number now."},
+            {label: "Does the speaker probably know her number?", options: ["Yes.", "The speaker has definitely forgotten every number.", "No."], answer: 2, explanation: "The usual implication is that the speaker does not know her number, so the call is hypothetical."}
+          ]},
+          {prompt: "“If I won a scholarship next year, I would study abroad.”", parts: [
+            {label: "When is the imagined situation?", options: ["In the future.", "Last year.", "It must be happening now."], answer: 0, explanation: "Next year makes the future reference explicit, even though won is a past form."},
+            {label: "Does the speaker say that winning is impossible?", options: ["Yes, it cannot happen.", "No, the speaker presents it as hypothetical.", "No, the speaker guarantees it will happen."], answer: 1, explanation: "The second conditional can express a tentative or distant future possibility; it does not automatically mean impossible."}
+          ]},
+          {prompt: "“If this flat had a balcony, it would be perfect.”", parts: [
+            {label: "Does the flat have a balcony?", options: ["Yes, a large one.", "It had one in the past.", "No, the speaker is imagining one."], answer: 2, explanation: "This sentence imagines changing a current fact about the flat."}
+          ]},
+          {prompt: "“If I spoke Italian, I could work in Rome.”", parts: [
+            {label: "Does could mean the speaker would definitely choose to work there?", options: ["No, it expresses an ability or opportunity.", "Yes, it is a definite decision.", "Yes, the speaker already works there."], answer: 0, explanation: "Could describes what would be possible, without saying the speaker would choose it."}
+          ]},
+          {prompt: "“If I had more savings, I might take a year off.”", parts: [
+            {label: "Would taking a year off be certain in that imagined situation?", options: ["Yes, definitely.", "No, it would be one possibility.", "No, it would be impossible."], answer: 1, explanation: "Might makes the imagined result less certain than would."}
+          ]}
+        ]
+      },
+      {
+        title: "Respond naturally",
+        intro: "Choose the response that best fits each situation and the meaning requested. Some alternatives are grammatical but do not fit the context.",
+        items: [
+          {prompt: "Your friend says, “My manager keeps giving me extra work, but I’m afraid to say anything.” Give advice from their position.", parts: [
+            {options: ["If I were you, I talked to my manager yesterday.", "If I were you, I’d arrange a meeting to discuss the workload.", "If you talk to your manager, you will definitely get promoted."], answer: 1, explanation: "If I were you + I’d gives advice naturally. The last response makes an unsupported guarantee."}
+          ]},
+          {prompt: "You live far from work and spend two hours commuting. Imagine how living closer would change your routine.", parts: [
+            {options: ["If I live closer, I commute for two hours every day.", "If I had lived closer, I would have walked to work yesterday.", "If I lived closer, I’d walk to work and have more time in the evenings."], answer: 2, explanation: "Lived imagines a different present; I’d walk and have describe the resulting routine. The past alternative changes the time and meaning."}
+          ]},
+          {prompt: "You do not speak Spanish. Explain an opportunity it would create without committing to a plan.", parts: [
+            {options: ["If I spoke Spanish, I could apply for jobs in Madrid.", "If I spoke Spanish, I would definitely move to Madrid next month.", "If I would speak Spanish, I could apply for jobs in Madrid."], answer: 0, explanation: "Could apply expresses an opportunity. Would definitely move commits to a result, and would speak does not fit the standard if-clause pattern."}
+          ]},
+          {prompt: "A friend asks what you would do with an unexpected month off. Travelling is only one option; you are undecided.", parts: [
+            {options: ["If I had a month off, I would certainly travel the whole time.", "If I had a month off, I might travel for a week or two.", "If I have a month off, I travelled last summer."], answer: 1, explanation: "Might travel matches your uncertainty about the imagined result."}
+          ]},
+          {prompt: "You have no plans to start a business, but you and a friend are imagining the possibility. Ask about their choice.", parts: [
+            {options: ["What kind of business you would start if you had the money?", "What kind of business did you start last year?", "What kind of business would you start if you had the money?"], answer: 2, explanation: "Would you start uses question word order and had sets up a hypothetical situation."}
+          ]},
+          {prompt: "You are discussing an unlikely chance to lead your city. Suggest a change and explain its imagined effect.", parts: [
+            {options: ["If I were mayor, I’d improve bus services so more people could leave their cars at home.", "If I were mayor, I will improved bus services.", "If I am mayor, I improved bus services last year."], answer: 0, explanation: "This connects a hypothetical role, a proposed action and its possible benefit in a natural way."}
+          ]}
+        ]
+      },
+      {
+        title: "Use it in your own words",
+        intro: "Write 2–4 connected sentences for each situation. Use second conditionals naturally and explain your ideas. You may invent details. Your teacher reviews these responses; model answers appear after submission.",
+        items: [
+          {prompt: "Imagine changing one thing about your current home, studies or work. Describe the real situation, then explain what you would do and how life would change if that situation were different.", criterion: "Is the real situation clear? Does at least one second conditional use if + past simple and would + base verb to express a different present? Are the results relevant and connected?", model: "My commute takes nearly two hours a day. If I lived closer to work, I’d cycle there and spend less on transport. I’d also have more time to cook in the evening."},
+          {prompt: "A friend has been offered a better-paid job in another city but worries about leaving friends and family. Give advice using If I were you, and explain your reason. Avoid promising a perfect outcome.", criterion: "Does If I were you introduce relevant advice with would + base verb? Is there a clear reason? Accept thoughtful advice for either decision and other valid wording.", model: "If I were you, I’d ask whether you could try the role for a few months before moving permanently. That would give you time to see whether the new job suited you. I’d also think about how often you could visit home."},
+          {prompt: "Imagine you received funding for a community project. Suggest a project and explain what it could make possible. Include a second conditional with could and another with would or might; make the difference in meaning clear.", criterion: "Are the hypothetical conditions formed with the past simple? Is could + base verb used for an opportunity or ability, and would or might + base verb for an intended or less certain result? Is the proposal coherent?", model: "If we received the funding, we could turn the empty shop into a study space. If it were open in the evenings, local students would have somewhere quiet to work. We might also organise free language exchanges."},
+          {prompt: "A friend asks, “If you had the chance to live abroad for a year, would you take it?” Reply with your decision and reasons, then ask your friend a follow-up question using the second conditional.", criterion: "Does the reply develop the hypothetical future naturally? Does the follow-up question use would + subject + base verb with an if + past simple condition? Are ideas connected? Accept would, could and might where the meaning fits.", model: "I think I would, especially if I could keep my current job remotely. If I lived abroad for a year, I’d try to learn the local language and meet people outside work. Where would you go if you had the same opportunity?"}
+        ]
+      }
+    ]
   }
 ];
