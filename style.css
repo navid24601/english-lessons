@@ -27,3 +27,30 @@ button:active{transform:translate(2px,2px)}button:disabled{opacity:.5;cursor:not
 .meaning-example{border-left:3px solid var(--accent);padding:.5rem .8rem;background:var(--surface2)}
 .meaning-side .muted{font-size:.95rem}
 @media(max-width:650px){.meaning-pair{grid-template-columns:1fr}.meaning-side+.meaning-side{border-left:0;border-top:1px solid var(--rule)}}
+
+/* Lesson 8: responsive teaching cards and an imagined-condition diagram. */
+.conditional-teaching{margin:0 0 3rem}
+.conditional-teaching>section{margin:2rem 0;padding:1.3rem;background:var(--surface);border:1px solid var(--rule)}
+.conditional-teaching h3{color:var(--accent);margin-top:0;line-height:1.3}
+.conditional-teaching h4{font:700 1rem/1.5 var(--body);margin:0 0 .7rem}
+.conditional-teaching li+li{margin-top:.6rem}
+.conditional-form{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;padding:1rem;background:var(--surface2)}
+.conditional-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1rem 0}
+.conditional-grid>article{min-width:0;border:1px solid var(--rule);padding:1rem}
+.conditional-grid p:last-child{margin-bottom:0}
+.conditional-modals{grid-template-columns:repeat(3,minmax(0,1fr))}
+.conditional-diagram{margin:1.5rem 0 0;padding:1.2rem;background:var(--bg);border:1px solid var(--rule)}
+.conditional-reality{border-left:3px solid var(--rule);padding:.5rem 1rem}
+.conditional-diagram p{margin:.4rem 0}
+.conditional-diagram .conditional-imagine{margin:1.2rem 0;color:var(--muted)}
+.conditional-flow{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:1rem;align-items:center}
+.conditional-flow>div{padding:1rem;background:var(--surface2);border:1px solid var(--accent);min-width:0}
+.conditional-arrow{font-size:2rem;color:var(--accent)}
+.conditional-diagram figcaption{margin-top:1rem;color:var(--muted);font-size:.95rem}
+.conditional-mistakes>article{padding:1rem 0;border-top:1px solid var(--rule)}
+.conditional-mistakes del{color:#ff9999;text-decoration:line-through;text-decoration-thickness:2px}
+@media(max-width:650px){
+  .conditional-grid,.conditional-modals,.conditional-flow{grid-template-columns:minmax(0,1fr)}
+  .conditional-teaching>section,.conditional-diagram{padding:1rem}
+  .conditional-arrow{justify-self:center;transform:rotate(90deg);line-height:1}
+}
