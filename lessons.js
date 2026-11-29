@@ -2139,5 +2139,132 @@ const LESSONS = [
         ]
       }
     ]
+  },
+  {
+    id: 9,
+    title: "Feelings, Prepositions and Gerunds",
+    description: "Adjective and verb collocations + -ing forms",
+    intro: `<div class="lesson-intro"><p class="kicker">Lesson 09 / Vocabulary and grammar review</p><h1>Feelings, Prepositions and Gerunds</h1><p class="lead">Talk about feelings, habits and choices using familiar expressions followed by an -ing form.</p><p class="muted">Four shared tasks practise vocabulary and grammar together. Progress is saved in this browser. Your teacher reviews your writing here on the same browser.</p></div>
+<section class="meaning-reference" aria-labelledby="collocations-heading"><h2 id="collocations-heading">Useful combinations</h2><p>Learn the preposition as part of the expression. These are the combinations practised in this lesson; other prepositions can be possible with different meanings or contexts.</p>
+<article class="meaning-card"><h3>Adjectives: feelings and reactions</h3><div class="meaning-pair"><div class="meaning-side"><h4>With about</h4><ul><li><strong>angry about</strong>: annoyed about something</li><li><strong>crazy about</strong>: liking something very much (informal)</li><li><strong>excited about</strong>: looking forward to something with enthusiasm</li><li><strong>happy about</strong>: pleased about something</li><li><strong>unhappy about</strong>: dissatisfied or not pleased</li><li><strong>sad about</strong>: feeling sorrow</li><li><strong>upset about</strong>: feeling unhappy or worried</li></ul></div><div class="meaning-side"><h4>With of or with</h4><ul><li><strong>afraid of</strong>: feeling fear</li><li><strong>sick and tired of</strong>: very annoyed by something that keeps happening (informal)</li><li><strong>bored with</strong>: no longer interested in something</li></ul><p class="meaning-example">I’m <strong>excited about joining</strong> the choir.<br>He’s <strong>bored with doing</strong> the same exercises.</p><p class="muted">Some feelings overlap: someone can be both sad and upset. Use the context to choose the most suitable expression.</p></div></div></article>
+<article class="meaning-card"><h3>Verbs: what people do or think</h3><div class="meaning-pair"><div class="meaning-side"><h4>With about</h4><ul><li><strong>complain about</strong>: say that something is wrong or annoying</li><li><strong>talk about</strong>: discuss a subject</li><li><strong>think about</strong>: consider an idea or action</li><li><strong>worry about</strong>: feel anxious about something</li></ul></div><div class="meaning-side"><h4>Other combinations</h4><ul><li><strong>apologize for</strong>: say sorry for something</li><li><strong>believe in</strong>: think an action or principle is good or right</li><li><strong>object to</strong>: oppose something or say you disagree with it</li></ul><p class="meaning-example">We <strong>believe in sharing</strong> ideas.<br>She <strong>doesn’t object to helping</strong> a colleague.</p><p class="muted">Think of + -ing can also mean consider: “I’m thinking of moving.” This lesson mainly practises think about.</p></div></div></article></section>
+<section class="grammar-reference" aria-labelledby="gerund-heading"><h2 id="gerund-heading">The grammar connection</h2><p>After a preposition, use a <strong>gerund (verb + -ing)</strong> when you want to name an action. A noun can also follow: <em>excited about the trip / excited about travelling</em>.</p><div class="grammar-table-scroll"><table><caption>Keep the expression and preposition together, then add the -ing form.</caption><thead><tr><th scope="col">Pattern</th><th scope="col">Example</th><th scope="col">Remember</th></tr></thead><tbody>
+<tr><th scope="row">be + adjective + preposition + -ing</th><td>Rosa <strong>is happy about learning</strong> a new skill.</td><td>Include the correct form of be: I am, she is, they are.</td></tr>
+<tr><th scope="row">verb + preposition + -ing</th><td>Omar <strong>apologized for interrupting</strong> the lesson.</td><td>The first verb shows tense; the verb after the preposition stays in the -ing form.</td></tr>
+<tr><th scope="row">object to + -ing</th><td>I don’t <strong>object to waiting</strong> outside.</td><td>To is a preposition here, so use object to waiting rather than object to wait.</td></tr>
+<tr><th scope="row">How about / What about + -ing?</th><td><strong>How about trying</strong> a different route?<br><strong>What about taking</strong> the bus?</td><td>Use these patterns to make suggestions.</td></tr>
+<tr><th scope="row">instead of + -ing</th><td>We walked <strong>instead of driving</strong>.</td><td>This introduces the action you replace or choose not to do.</td></tr>
+</tbody></table></div><p><strong>Spelling reminders:</strong> be → being; have → having; make → making; run → running. With two actions after one preposition, keep both in the -ing form: <em>She’s crazy about swimming and cycling.</em></p><p class="muted">Choose answers before submitting each task. Explanations and writing examples appear after submission.</p></section>`,
+    tasks: [
+      {
+        title: "Find the right expression",
+        intro: "Choose the expression that fits the clue and completes the sentence. Focus on meaning and the preposition used with each adjective.",
+        items: [
+          {prompt: "Lena is annoyed because her flatmate keeps borrowing her bike without asking. She’s ___ having to look for it every morning.", parts: [
+            {options: ["happy about", "angry about", "afraid of"], answer: 1, explanation: "Angry about expresses annoyance at the repeated borrowing. Having follows the preposition about."}
+          ]},
+          {prompt: "Ravi loves baking so much that he spends every free afternoon trying recipes. He’s ___ making bread.", parts: [
+            {options: ["crazy about", "bored with", "sad about"], answer: 0, explanation: "Crazy about means liking something very much. Here it describes strong enthusiasm for making bread."}
+          ]},
+          {prompt: "Ava can’t wait for her first trip abroad. She’s ___ exploring a new city next month.", parts: [
+            {options: ["sick and tired of", "unhappy about", "excited about"], answer: 2, explanation: "Excited about fits enthusiastic anticipation of a future experience. Exploring names that experience."}
+          ]},
+          {prompt: "Ben is pleased that the new timetable gives him more family time. He’s ___ finishing work earlier.", parts: [
+            {options: ["afraid of", "happy about", "angry about"], answer: 1, explanation: "Happy about means pleased about the change. Finishing is the gerund after about."}
+          ]},
+          {prompt: "Maya is dissatisfied with the new rota because she loses every weekend off. She’s ___ working on Saturdays.", parts: [
+            {options: ["unhappy about", "crazy about", "excited about"], answer: 0, explanation: "Unhappy about expresses dissatisfaction with the rota. The other choices express positive enthusiasm."}
+          ]},
+          {prompt: "Noah feels sorrow because he has to leave his closest friends when he moves. He’s ___ saying goodbye.", parts: [
+            {options: ["happy about", "bored with", "sad about"], answer: 2, explanation: "Sad about fits sorrow over leaving friends. Saying follows about."}
+          ]},
+          {prompt: "Sara lost the only recording of her grandmother’s voice. She is distressed and ___ losing something so personal.", parts: [
+            {options: ["crazy about", "upset about", "excited about"], answer: 1, explanation: "Upset about describes emotional distress about the loss. The positive expressions do not fit this context."}
+          ]},
+          {prompt: "Eli feels frightened whenever he has to speak to a large audience. He’s ___ giving presentations.", parts: [
+            {options: ["afraid of", "happy about", "crazy about"], answer: 0, explanation: "Afraid of expresses fear. Use of + giving to name the activity he fears."}
+          ]},
+          {prompt: "The printer breaks down daily, and Kim has had enough of repairing it. She’s ___ fixing the same problem.", parts: [
+            {options: ["excited about", "happy about", "sick and tired of"], answer: 2, explanation: "Sick and tired of is an informal expression for strong annoyance with something that keeps happening."}
+          ]},
+          {prompt: "The exercises are so repetitive that Alex has lost interest. Alex is ___ doing the same worksheet again.", parts: [
+            {options: ["afraid of", "bored with", "crazy about"], answer: 1, explanation: "Bored with describes a lack of interest. The lesson practises with + doing in this expression."}
+          ]}
+        ]
+      },
+      {
+        title: "Build the grammar",
+        intro: "Choose the preposition and gerund combination that completes each sentence. Keep tense and word order in mind.",
+        items: [
+          {prompt: "The team believes ___ equipment rather than buying one set for each person.", parts: [
+            {options: ["in to share", "about sharing", "in sharing"], answer: 2, explanation: "Believe in + gerund expresses support for a practice: believes in sharing. The -s belongs on believes, not on sharing."}
+          ]},
+          {prompt: "I don’t object ___ an extra ten minutes; I have plenty of time.", parts: [
+            {options: ["to waiting", "to wait", "for waiting"], answer: 0, explanation: "Object takes the preposition to, followed by a gerund: object to waiting. Don’t object means you have no objection."}
+          ]},
+          {prompt: "Yesterday, Dan apologized ___ late to the workshop.", parts: [
+            {options: ["about be", "for being", "for to be"], answer: 1, explanation: "Apologize for + gerund gives the reason for saying sorry. The gerund of be is being; apologized carries the past tense."}
+          ]},
+          {prompt: "Residents often complain ___ for the lift because it is so slow.", parts: [
+            {options: ["for waiting", "about wait", "about waiting"], answer: 2, explanation: "Complain about + gerund names the problem: complain about waiting. Waiting follows the preposition."}
+          ]},
+          {prompt: "At lunch, we talked ___ a community garden next spring.", parts: [
+            {options: ["about starting", "about to start", "in starting"], answer: 0, explanation: "Talk about + gerund names the subject discussed. Talked shows the past; starting follows about."}
+          ]},
+          {prompt: "I’m thinking ___ a short course, but I haven’t decided yet. Use the combination with about.", parts: [
+            {options: ["about to take", "about taking", "about take"], answer: 1, explanation: "Thinking about taking means considering that action. Thinking of taking is also natural, but the prompt asks for about."}
+          ]},
+          {prompt: "Before each interview, Jo worries ___ the interviewer’s name.", parts: [
+            {options: ["of forgetting", "about forget", "about forgetting"], answer: 2, explanation: "Worry about + gerund names the source of anxiety. Forgetting is the -ing form of forget."}
+          ]},
+          {prompt: "Nina is excited ___ her friends and ___ dinner together tonight.", parts: [
+            {label: "Complete both gaps.", options: ["about seeing / cooking", "about to see / cook", "about seeing / to cook"], answer: 0, explanation: "Both actions follow about, so both use gerunds: excited about seeing her friends and cooking dinner."}
+          ]},
+          {prompt: "Complete these two suggestions with a gerund.", parts: [
+            {label: "How about ___ a break?", options: ["take", "taking", "to take"], answer: 1, explanation: "How about + gerund makes a suggestion: How about taking a break?"},
+            {label: "What about ___ lunch together?", options: ["to have", "have", "having"], answer: 2, explanation: "What about also takes a gerund. Have loses its final -e: having."}
+          ]},
+          {prompt: "We saved money by making lunch at home instead ___ it at a café.", parts: [
+            {options: ["of buying", "to buy", "of buy"], answer: 0, explanation: "Instead of + gerund introduces the alternative we did not choose: instead of buying it at a café."}
+          ]}
+        ]
+      },
+      {
+        title: "Read the situation",
+        intro: "Choose the wording that preserves the meaning and uses the vocabulary and grammar naturally. Then check the meaning where asked.",
+        items: [
+          {prompt: "Tara accepts that she will share a desk. She has no objection, although she would prefer her own desk.", parts: [
+            {label: "Which sentence accurately describes her position?", options: ["Tara objects to sharing a desk.", "Tara is crazy about sharing a desk.", "Tara doesn’t object to sharing a desk."], answer: 2, explanation: "Doesn’t object to sharing means she is not opposed to it. It does not claim that she loves the arrangement."},
+            {label: "What does to do in the correct sentence?", options: ["It is a preposition followed by a gerund.", "It introduces an infinitive followed by a base verb.", "It shows that the action happened in the past."], answer: 0, explanation: "To is part of object to. Because it is a preposition here, it takes sharing rather than share."}
+          ]},
+          {prompt: "Amir is anxious that he may miss a deadline. He wants to describe this concern to a colleague.", parts: [
+            {options: ["I’m happy about missing the deadline.", "I’m worried about missing the deadline.", "I’m worried about to miss the deadline."], answer: 1, explanation: "Worried about missing expresses the concern with a gerund after about. Worried is the adjective related to the verb worry."}
+          ]},
+          {prompt: "Lou supports solving disagreements through discussion. Choose a sentence that describes this principle, rather than one particular conversation.", parts: [
+            {options: ["Lou believes in discussing problems calmly.", "Lou apologized for discussing problems calmly.", "Lou talked about a problem calmly yesterday."], answer: 0, explanation: "Believes in discussing expresses support for a general practice. The other sentences describe specific actions rather than that principle."}
+          ]},
+          {prompt: "Irene has lost interest in doing identical reports all day. She is considering asking for different duties, but has not decided.", parts: [
+            {options: ["She’s excited about writing reports and has already changed jobs.", "She’s bored with write reports and thinks about ask for a change.", "She’s bored with writing reports and is thinking about asking for different duties."], answer: 2, explanation: "Bored with writing describes the lack of interest; thinking about asking describes an option under consideration. Both prepositions are followed by gerunds."}
+          ]},
+          {prompt: "A friend wants a quiet evening. Suggest cooking at home as an alternative to eating at a busy restaurant.", parts: [
+            {options: ["How about to cook at home instead of eating out?", "What about cooking at home instead of eating out?", "What about cooking at home instead of eat out?"], answer: 1, explanation: "Both What about and instead of take gerunds: cooking and eating."},
+            {label: "In that suggestion, which action is the proposed alternative?", options: ["Eating at the restaurant.", "Doing both activities is required.", "Cooking at home."], answer: 2, explanation: "The action after instead of is the one being replaced. Cooking at home is the proposed choice."}
+          ]},
+          {prompt: "Yesterday, Pat interrupted a colleague and later said sorry. Choose a report that correctly links the apology to its reason.", parts: [
+            {options: ["Pat apologized for interrupting a colleague.", "Pat apologized for to interrupt a colleague.", "Pat apologized in interrupting a colleague."], answer: 0, explanation: "Apologized for interrupting uses the required preposition and gerund. Apologized shows when the apology happened."}
+          ]}
+        ]
+      },
+      {
+        title: "Write it in your own words",
+        intro: "Use the vocabulary and grammar together in four short pieces of writing. Follow the requirements in each prompt; you may invent details. Your teacher reviews the writing, and possible model answers appear after submission.",
+        items: [
+          {prompt: "Write 3–4 connected sentences about your feelings towards everyday activities. Use three different adjective + preposition + gerund combinations from the reference, including at least one positive feeling and one negative feeling. Add a reason for at least one feeling.", criterion: "Are there three different target adjective + preposition + gerund combinations, with an appropriate form of be? Do they include positive and negative feelings? Is at least one reason clear, and are the ideas connected? Accept any plausible personal or invented details.", model: "I’m crazy about trying new recipes, so I cook most evenings. I’m happy about sharing meals with my family. However, I’m sick and tired of washing every pan afterwards. My brother usually helps when he is home."},
+          {prompt: "Write a 3–4 sentence profile of a colleague or student. Use believe in + gerund for a principle, doesn’t/don’t object to + gerund for something the person accepts, and worry/worries about + gerund for a concern. Connect the details so the profile makes sense.", criterion: "Does the profile include all three verb + preposition + gerund patterns? Is object to followed by an -ing form, with a suitable negative auxiliary? Do believes/worries or believe/worry agree with the subject? Are the details coherent?", model: "My colleague believes in helping new members of the team. She doesn’t object to answering their questions, even on busy days. However, she worries about falling behind with her own work. She now sets aside half an hour each morning for questions."},
+          {prompt: "Write a 3–4 sentence message after a minor mistake at work or college. Apologize for + gerund, describe a feeling with adjective + preposition + gerund, and explain what you will do instead of + gerund next time.", criterion: "Does the message link an apology to the mistake with apologize/apologise for + gerund? Is there a meaningful feeling expressed with adjective + preposition + gerund? Does instead of + gerund identify the action being replaced? Is the intended change clear? Accept spelling and tense variations that fit the message.", model: "I apologize for sending the wrong file this morning. I’m upset about causing extra work for the group. Next time, I’ll check the attachment instead of clicking send immediately. I’ll send the corrected file this afternoon."},
+          {prompt: "Write a supportive 4–5 sentence note to a friend who is unhappy with a repetitive routine. Mention their situation using bored with or sick and tired of + gerund. Make two relevant suggestions, one with How about + gerund and one with What about + gerund. Include instead of + gerund in one suggestion and explain how a change might help.", criterion: "Does the note describe the routine with an appropriate target expression? Do both suggestion patterns use gerunds? Does instead of + gerund introduce a clear alternative? Are the suggestions relevant and supportive, with a plausible benefit? Accept other natural wording and invented details.", model: "You sound bored with spending every evening at home. How about joining the walking group on Wednesday? What about visiting the new café instead of ordering dinner alone on Friday? A change of scene might help you relax. I’d be happy to come with you."}
+        ]
+      }
+    ]
   }
 ];
