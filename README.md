@@ -14,9 +14,11 @@ A static collection of interactive English lessons. Learners can answer question
 
 ## How it works
 
-All eight existing lessons use the shared system: their material lives in `lessons.js`, and `lesson.html` and `lesson.js` display and run them. The home page reads `LESSONS` from `lessons.js` and builds its list automatically. A lesson link opens `lesson.html?id=8` (for example); the shared viewer finds that ID in the catalog and renders its content. The final task is teacher-reviewed writing; preceding tasks are multiple-choice activities. The viewer handles different numbers of tasks and questions.
+All nine existing lessons use the shared system: their material lives in `lessons.js`, and `lesson.html` and `lesson.js` display and run them. The home page reads `LESSONS` from `lessons.js` and builds its list automatically. A lesson link opens `lesson.html?id=9` (for example); the shared viewer finds that ID in the catalog and renders its content. The final task is teacher-reviewed writing; preceding tasks are multiple-choice activities. The viewer handles different numbers of tasks and questions.
 
 Lesson 8 reviews the Second Conditional at B2 level. Its teaching note includes a responsive meaning diagram and red, struck-through mistakes. The four tasks cover basic form, concept-checking questions, contextual responses and teacher-reviewed writing. To publish this addition, upload both `lessons.js` and `style.css`; this README update is documentation only.
+
+Lesson 9 combines adjective and verb + preposition collocations with gerunds after prepositions, based on the vocabulary and grammar in the supplied Connectivity 2 extract. Its four shared tasks cover expression meanings, preposition and gerund forms, use in context, and teacher-reviewed writing. The reference covers all ten adjective combinations and seven verb combinations from the extract, plus How about, What about and instead of. It uses the existing viewer, progress storage, feedback, export and styles. To publish lesson 9, upload `lessons.js`; upload `README.md` as well to keep the repository documentation current. No new HTML or CSS files are needed.
 
 Progress and teacher reviews are stored in the learner's browser, tied to the site's origin and the lesson ID. They are not stored in the GitHub repository or synchronized between devices. The Markdown export includes saved attempts and drafts, answer keys, explanations, and available teacher feedback. Native file sharing is used where supported; otherwise the file is downloaded.
 
