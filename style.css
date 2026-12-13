@@ -28,6 +28,30 @@ button:active{transform:translate(2px,2px)}button:disabled{opacity:.5;cursor:not
 .meaning-side .muted{font-size:.95rem}
 @media(max-width:650px){.meaning-pair{grid-template-columns:1fr}.meaning-side+.meaning-side{border-left:0;border-top:1px solid var(--rule)}}
 
+/* Lesson 10: clause relationships, with readable stacked branches on mobile. */
+.complex-teaching{margin:0 0 3rem}
+.complex-teaching>section{margin:1.5rem 0;padding:1.3rem;background:var(--surface);border:1px solid var(--rule)}
+.complex-teaching h3{margin-top:0;color:var(--accent);line-height:1.3}
+.complex-teaching li+li{margin-top:.65rem}
+.complex-teaching del{color:#ff9999;text-decoration-thickness:2px}
+.clause-diagram{margin:1.5rem 0 0;padding:1.2rem;background:var(--bg);border:1px solid var(--rule)}
+.clause-whole{padding:1rem;background:var(--surface2);border-left:3px solid var(--accent)}
+.clause-whole>strong{color:var(--accent)}
+.clause-diagram p{margin:.5rem 0}
+.clause-branches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;padding-top:1.5rem;position:relative}
+.clause-branches::before{content:"";position:absolute;top:0;left:25%;right:25%;height:.75rem;border-bottom:1px solid var(--rule)}
+.clause-branches::after{content:"";position:absolute;top:0;left:50%;height:.75rem;border-left:1px solid var(--rule)}
+.clause-branches>div{position:relative;min-width:0;padding:1rem;border:1px solid var(--rule);background:var(--surface)}
+.clause-branches>div::before{content:"";position:absolute;bottom:100%;left:50%;height:.75rem;border-left:1px solid var(--rule)}
+.clause-branches h4{margin:0;font:700 1rem/1.5 var(--body);color:var(--accent)}
+.clause-branches span,.clause-diagram figcaption{color:var(--muted);font-size:.95rem}
+.clause-diagram figcaption{margin-top:1rem}
+@media(max-width:650px){
+  .complex-teaching>section,.clause-diagram{padding:1rem}
+  .clause-branches{grid-template-columns:minmax(0,1fr);padding-top:1rem}
+  .clause-branches::before,.clause-branches::after,.clause-branches>div::before{display:none}
+}
+
 /* Lesson 8: responsive teaching cards and an imagined-condition diagram. */
 .conditional-teaching{margin:0 0 3rem}
 .conditional-teaching>section{margin:2rem 0;padding:1.3rem;background:var(--surface);border:1px solid var(--rule)}
