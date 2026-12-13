@@ -2266,5 +2266,279 @@ const LESSONS = [
         ]
       }
     ]
+  },
+  {
+    id: 10,
+    title: "Complex Sentences",
+    description: "B1 grammar: connect ideas and describe people, things and places",
+    intro: `<div class="lesson-intro"><p class="kicker">Lesson 10 / B1 grammar</p><h1>Complex Sentences</h1><p class="lead">Explain why, say when things happen, and make it clear which person or thing you mean.</p><p class="muted">Three practice tasks and one writing task. Progress is saved in this browser. Your teacher reviews your writing here in the same browser.</p></div>
+<section class="complex-teaching" aria-labelledby="complex-start"><h2 id="complex-start">Learn it first</h2>
+<section aria-labelledby="complex-parts"><h3 id="complex-parts">1. One sentence, two connected parts</h3><p>A <strong>clause</strong> is a group of words with a subject and a verb. A complex sentence has a <strong>main clause</strong>, which can be a sentence on its own, and at least one <strong>dependent clause</strong>, which needs the main clause.</p><p>Start with these two useful patterns:</p><ul><li><strong>Add a reason, a contrast, a time or a condition:</strong> I stayed home <strong>because I felt ill.</strong></li><li><strong>Say which person, thing or place you mean:</strong> The woman <strong>who lives upstairs</strong> is a nurse.</li></ul>
+<figure class="clause-diagram" aria-labelledby="clause-diagram-caption"><div class="clause-whole"><strong>A complete complex sentence</strong><p>I stayed home because I felt ill.</p></div><div class="clause-branches"><div><h4>Main clause</h4><p>I stayed home.</p><span>This can stand alone.</span></div><div><h4>Dependent clause</h4><p><strong>because</strong> I felt ill</p><span>This gives the reason. On its own, it leaves us asking: what happened?</span></div></div><figcaption id="clause-diagram-caption">Each part has a subject (I) and a verb (stayed / felt). Because connects the reason to the main idea.</figcaption></figure></section>
+<section class="grammar-reference" aria-labelledby="complex-linkers"><h3 id="complex-linkers">2. Choose a word that shows the connection</h3><p>After each linking word below, use a clause: <strong>subject + verb</strong>.</p><div class="grammar-table-scroll"><table><caption>Common ways to connect ideas</caption><thead><tr><th scope="col">Linking word</th><th scope="col">Example</th><th scope="col">Connection</th></tr></thead><tbody>
+<tr><th scope="row">because</th><td>We took a taxi <strong>because no buses were running.</strong></td><td>Reason: why we took a taxi.</td></tr>
+<tr><th scope="row">although</th><td><strong>Although it was cold,</strong> we ate outside.</td><td>Contrast: we did something surprising in that situation.</td></tr>
+<tr><th scope="row">when</th><td>Call me <strong>when you get home.</strong></td><td>Time: at the time you get home.</td></tr>
+<tr><th scope="row">while</th><td>I washed the dishes <strong>while Jo was cooking.</strong></td><td>Two activities happening at the same time.</td></tr>
+<tr><th scope="row">before / after</th><td><strong>Before I left,</strong> I checked the windows.<br>We had dinner <strong>after we finished work.</strong></td><td>The order of events: checking first; dinner later.</td></tr>
+<tr><th scope="row">until</th><td>Wait here <strong>until I come back.</strong></td><td>An action or situation continues up to a time.</td></tr>
+<tr><th scope="row">if</th><td><strong>If it rains,</strong> we'll eat inside.</td><td>Condition: eating inside depends on the rain.</td></tr>
+</tbody></table></div><p><strong>Because or because of?</strong> Use <em>because + subject + verb</em>: We stayed inside <strong>because it was raining</strong>. Before a noun, use <em>because of</em>: We stayed inside <strong>because of the rain</strong>.</p></section>
+<section aria-labelledby="complex-order"><h3 id="complex-order">3. Put the parts in order</h3><p>With the linking words in the table, you can often put either clause first. Keep the linking word with its clause.</p><ol><li><strong>Dependent clause first:</strong> Because I was tired<strong>,</strong> I went home. Use a comma between the two parts.</li><li><strong>Main clause first:</strong> I went home because I was tired. You usually do not need a comma in this order.</li></ol><p>These sentences have the same meaning. A part such as <em>Because I was tired.</em> is not a complete sentence for the writing in this lesson.</p><div class="meaning-example"><p><strong>Use one linking pattern:</strong><br>Although I was tired, I finished my homework.<br>I was tired, but I finished my homework.</p><p>Do not use <em>although ... but</em> together for the same contrast. Also avoid <em>because ... so</em> together for the same reason and result.</p></div></section>
+<section aria-labelledby="complex-future"><h3 id="complex-future">4. Talking about the future</h3><p>In these future time clauses, use the <strong>present simple</strong> after <strong>when, before, after</strong> and <strong>until</strong>. Use the present simple after <strong>if</strong> for a real future possibility too. You can use <strong>will</strong> in the main clause.</p><ul><li><strong>When she arrives,</strong> we'll start dinner. We expect her to arrive.</li><li><strong>If she arrives early,</strong> we'll have time for a walk. Arriving early is possible; it is not certain.</li><li>I'll check the address <strong>before I leave.</strong></li><li>We'll wait <strong>until the shop opens.</strong></li></ul><p class="meaning-example"><strong>Use:</strong> I'll call when I <strong>get</strong> home.<br><strong>Avoid:</strong> I'll call when I <del>will get</del> home.</p></section>
+<section class="grammar-reference" aria-labelledby="complex-relative"><h3 id="complex-relative">5. Say which person, thing or place</h3><p>A <strong>relative clause</strong> describes a noun. Here, it tells the listener <strong>which one</strong> you mean. Put it directly after that noun. Do not separate it with commas.</p><div class="grammar-table-scroll"><table><caption>Simple relative clauses</caption><thead><tr><th scope="col">Word</th><th scope="col">Example</th><th scope="col">Use</th></tr></thead><tbody>
+<tr><th scope="row">who / that</th><td>The neighbour <strong>who helped me</strong> lives on the first floor.</td><td>A person. That is also possible here.</td></tr>
+<tr><th scope="row">which / that</th><td>I need a bag <strong>that holds my laptop.</strong></td><td>A thing. Which is also possible here.</td></tr>
+<tr><th scope="row">where</th><td>Let's meet at the café <strong>where we had lunch.</strong></td><td>A place where something happens: where + subject + verb.</td></tr>
+</tbody></table></div><p><strong>Do not repeat the subject:</strong> The neighbour <strong>who helped me</strong> lives downstairs. Here, <em>who</em> is the subject of <em>helped</em>, so do not add <em>she</em>: <del>who she helped me</del>.</p><p><strong>A place can also be the subject:</strong> We need a café <strong>that stays open late</strong>. Use <em>where</em> for what happens there: a café <strong>where we can study</strong>.</p>
+<figure class="clause-diagram relative-diagram" aria-labelledby="relative-diagram-caption"><div class="clause-whole"><strong>Which neighbour?</strong><p>The neighbour <strong>who helped me</strong> lives downstairs.</p></div><div class="clause-branches"><div><h4>Main clause</h4><p>The neighbour lives downstairs.</p><span>The main message.</span></div><div><h4>Relative clause</h4><p>who helped me</p><span>Describes “the neighbour” and tells us which one.</span></div></div><figcaption id="relative-diagram-caption">The description fits inside the main clause, directly after the noun it describes.</figcaption></figure></section>
+<section aria-labelledby="complex-check"><h3 id="complex-check">Before you practise</h3><ul><li>Choose the connection you need: a reason, a contrast, a time, a condition or a description.</li><li>Keep a main clause so the sentence is complete.</li><li>Check the verb and the word order in each clause.</li><li>For now, join two clear ideas. You do not need a long sentence.</li></ul></section></section>`,
+    tasks: [
+      {
+        title: "Connect the ideas",
+        intro: "Choose the linking word that keeps the meaning of each situation.",
+        items: [
+          {prompt: "There were no more buses that night. That was our reason for walking home. We walked home ___ there were no more buses.", parts: [
+            {options: ["although", "because", "before"], answer: 1, explanation: "Because introduces the reason we walked. There were no buses, so we chose to walk."}
+          ]},
+          {prompt: "Leo felt nervous, but he still gave the talk. ___ he felt nervous, he gave the talk.", parts: [
+            {options: ["Because", "After", "Although"], answer: 2, explanation: "Although shows the contrast: Leo gave the talk even with those nervous feelings. After would change the time relationship."}
+          ]},
+          {prompt: "The cooking and the table-setting happened at the same time. I set the table ___ Maya was cooking.", parts: [
+            {options: ["while", "after", "because"], answer: 0, explanation: "While connects activities happening at the same time. After would put setting the table later."}
+          ]},
+          {prompt: "Finish your homework first; then play the game. You can play the game ___ you finish your homework.", parts: [
+            {options: ["before", "although", "after"], answer: 2, explanation: "After keeps the order: homework first, game second."}
+          ]},
+          {prompt: "Nobody can enter yet. Stay outside up to the moment the doors open. Wait outside ___ the doors open.", parts: [
+            {options: ["because", "until", "although"], answer: 1, explanation: "Until means the waiting continues up to the time the doors open."}
+          ]},
+          {prompt: "We may finish early, but we are not sure. Coffee together depends on that. ___ we finish early, we'll get a coffee.", parts: [
+            {options: ["If", "Although", "Because"], answer: 0, explanation: "If gives a condition. We will get a coffee only in the situation described; finishing early is not certain."}
+          ]},
+          {prompt: "I expect to reach the station at six. I'll text at that moment. I'll text you ___ I reach the station.", parts: [
+            {options: ["although", "before", "when"], answer: 2, explanation: "When gives the expected time of the message. Before would mean sending it earlier."}
+          ]},
+          {prompt: "Save your work first, then close the program. Save your work ___ you close the program.", parts: [
+            {options: ["after", "before", "although"], answer: 1, explanation: "Before shows that saving must happen earlier than closing the program."}
+          ]}
+        ]
+      },
+      {
+        title: "Build a complete sentence",
+        intro: "Choose the sentence or words that fit. Keep the grammar and the original meaning.",
+        items: [
+          {prompt: "This is your whole written answer to 'Why did you take a taxi?' Choose a complete sentence.", parts: [
+            {options: ["Because I was late.", "Because I was late, so I took a taxi.", "Because I was late, I took a taxi."], answer: 2, explanation: "Because I was late needs a main clause in this written exercise. I took a taxi completes it. Do not add so to the same because pattern. A short because answer can be natural in conversation."}
+          ]},
+          {prompt: "Keep the meaning of 'We went for a walk although it was raining.' Put the although clause first.", parts: [
+            {options: ["Although it was raining, we went for a walk.", "Although it was raining we, went for a walk.", "Although it was raining, but we went for a walk."], answer: 0, explanation: "The opening although clause ends after raining, so the comma goes there. Do not add but to the same contrast."}
+          ]},
+          {prompt: "This is a plan for tomorrow: 'When Ella ___, we ___ dinner.'", parts: [
+            {options: ["will arrive / will cook", "arrives / will cook", "arrives / cooked"], answer: 1, explanation: "Use the present simple, arrives, in this future time clause. Will cook goes in the main clause."}
+          ]},
+          {prompt: "There are several people outside. Identify the one who has the tickets: 'The person ___ is waiting by the door.'", parts: [
+            {options: ["who she has our tickets", "where we have our tickets", "who has our tickets"], answer: 2, explanation: "Who describes the person and is the subject of has. Adding she repeats the subject. Where describes a place."}
+          ]},
+          {prompt: "You want one kind of phone, not a particular brand: 'I'm looking for a phone ___.'", parts: [
+            {options: ["that takes clear photos", "that it takes clear photos", "where I take clear photos"], answer: 0, explanation: "That takes clear photos describes the phone. That is the subject of takes, so do not add it. A phone is a thing, not a place for a where clause."}
+          ]},
+          {prompt: "You and a friend had lunch at one of several cafés. Identify it: 'This is the café ___.'", parts: [
+            {options: ["which we had lunch", "where we had lunch", "where had lunch"], answer: 1, explanation: "Where introduces what happened at the café. The clause includes the subject we and the verb had."}
+          ]},
+          {prompt: "You need a shop that is open after work: 'Do you know a shop ___?'", parts: [
+            {options: ["where stays open after six", "that it stays open after six", "which stays open after six"], answer: 2, explanation: "Which is the subject of stays and describes the shop. That stays open would also work. Where needs a clause such as where we can shop after six."}
+          ]},
+          {prompt: "The trip is tomorrow. We will take the train only if the roads are icy. Choose the sentence that fits.", parts: [
+            {options: ["If the roads are icy, we'll take the train.", "If the roads will be icy, we'll take the train.", "If the roads are icy, we took the train."], answer: 0, explanation: "For this real future possibility, use if + present simple and will + base verb in the main clause."}
+          ]}
+        ]
+      },
+      {
+        title: "Choose what you mean",
+        intro: "Read the situation and choose the sentence that says what you need.",
+        items: [
+          {prompt: "Your train leaves at eight. You want to buy some water first. Tell your friend the order of your plan.", parts: [
+            {options: ["I'll buy some water after the train leaves.", "I'll buy some water before the train leaves.", "I'll buy some water until the train leaves."], answer: 1, explanation: "Before places buying the water first. After reverses the order. Until does not describe this single completed purchase naturally."}
+          ]},
+          {prompt: "You joined a football match despite having a sore foot. You want to show that contrast.", parts: [
+            {options: ["I played because my foot hurt.", "I played after my foot stopped hurting.", "I played although my foot hurt."], answer: 2, explanation: "Although shows that you played despite the pain. Because makes the pain your reason, and after changes when you played."}
+          ]},
+          {prompt: "You are showing someone a photo of several teachers. Point out the teacher with a red bag. Use a relative clause to identify her.", parts: [
+            {options: ["The teacher who is carrying a red bag teaches my class.", "Although the teacher is carrying a red bag, she teaches my class.", "The teacher teaches my class because she is carrying a red bag."], answer: 0, explanation: "Who is carrying a red bag identifies which teacher you mean. Although adds a contrast and because gives a reason; neither does the requested job."}
+          ]},
+          {prompt: "Your friend is definitely coming round this evening. Dinner will start after their arrival. Describe the plan as something you expect.", parts: [
+            {options: ["If you come round, we'll have dinner together.", "When you come round, we'll have dinner together.", "Before you come round, we'll have dinner together."], answer: 1, explanation: "When presents the visit as expected. If would make the visit a condition rather than present it as a definite plan. Before changes the order."}
+          ]},
+          {prompt: "You are waiting in a café. Your friend will call, and you will leave then. Explain how long you will stay.", parts: [
+            {options: ["I'll stay here after you call.", "I'll stay here because you called.", "I'll stay here until you call."], answer: 2, explanation: "Until shows that staying continues up to the call. After means staying later, and because gives a reason involving a past call."}
+          ]},
+          {prompt: "A visitor needs somewhere to work online. Recommend a place by describing what people can do there.", parts: [
+            {options: ["There's a library where you can use the Wi-Fi.", "There's a library which you can use the Wi-Fi.", "There's a library where can use the Wi-Fi."], answer: 0, explanation: "Where + you can use describes an activity at the library. Which does not replace at the library in this sentence, and the final option has no subject after where."}
+          ]}
+        ]
+      },
+      {
+        title: "Write connected ideas",
+        intro: "Write a short response to each prompt. You may invent details. Your teacher reviews your writing; example answers appear after you submit.",
+        items: [
+          {prompt: "Write 3-4 sentences about a day when your plans changed. Explain a reason with because and a contrast with although. Use when or while to connect two events in at least one sentence.", criterion: "Does the response use because for a reason, although for a clear contrast, and when or while for time? Does each complex sentence have a main clause and a complete dependent clause? Are the events connected, with suitable past forms and commas? Avoid although + but and because + so for the same connection. Accept other correct tenses if the context supports them.", model: "Although it was sunny in the morning, our picnic ended early. We packed our bags because dark clouds were coming. While we were walking to the bus stop, it started to rain. We had our lunch at home instead."},
+          {prompt: "Write a 3-4 sentence message about meeting a friend tomorrow. Include a plan with when, a possible change with if, and a sentence with before, after or until. Make the order of your plans clear.", criterion: "Does the message include when for an expected event, if for a real future condition, and before, after or until with a sensible time relationship? Do these future dependent clauses use present simple rather than will? Are the main clauses complete and the plans consistent? Accept will, a suitable present form, or an instruction in the main clauses.", model: "When you arrive, we'll get some lunch. If the café is busy, we'll try the place next door. I'll check the menu before I leave home. We can choose a film over lunch."},
+          {prompt: "Write 3-4 sentences to help a new student. Describe a helpful person using who or that, a useful thing using which or that, and a place using where. Say which person, thing or place you mean, rather than just giving names.", criterion: "Are there three meaningful relative clauses, describing a person, a thing and a place? Are who/that and which/that used correctly, without repeated subjects? Does where introduce a complete clause about an activity at the place? Are the descriptions directly after the relevant nouns, without commas around these identifying clauses? Accept any useful, coherent descriptions.", model: "The student who sits next to me can show you around. There's an app that shows all our homework. The room where we have lunch is on the ground floor. I'll take you there after class."}
+        ]
+      }
+    ]
+  },
+  {
+    id: 11,
+    title: "Work",
+    description: "B1+-B2 vocabulary: jobs, careers, job adverts and workplace duties",
+    intro: `<div class="lesson-intro"><p class="kicker">Lesson 11 / B1+-B2 vocabulary</p><h1>Work</h1><p class="lead">Describe jobs, understand job adverts and talk about what people do at work.</p><p class="muted">Three scored tasks and one writing task. Progress is saved in this browser. Your teacher reviews your writing here in the same browser.</p></div>
+<section class="meaning-reference" aria-labelledby="work-reference-heading"><h2 id="work-reference-heading">Useful word partnerships</h2><p>A <strong>job</strong> is a particular position. <strong>Work</strong> is the activity or tasks you do. A <strong>career</strong> is your working life or progress in a field. Say <strong>have a job</strong>, not <em>have a work</em>.</p><details><summary>Open the vocabulary reference</summary>
+<section class="grammar-reference" aria-labelledby="work-career-heading"><h3 id="work-career-heading">Jobs, careers and work</h3><div class="grammar-table-scroll"><table><caption>Learn the whole phrase. The descriptions can overlap: a job can be both demanding and fulfilling.</caption><thead><tr><th scope="col">Phrase</th><th scope="col">Meaning or pattern</th><th scope="col">Focus</th></tr></thead><tbody>
+<tr><th scope="row">a fulfilling job / a rewarding job</th><td>A job that gives you personal satisfaction or makes you feel your work matters.</td><td>How the work makes you feel.</td></tr>
+<tr><th scope="row">a lucrative job</th><td>A job that earns you a lot of money.</td><td>Money, rather than personal satisfaction.</td></tr>
+<tr><th scope="row">a high-powered job</th><td>An important job with a lot of influence or responsibility.</td><td>The level of the position.</td></tr>
+<tr><th scope="row">a demanding job</th><td>A job that needs a lot of effort, time or attention.</td><td>What the job requires.</td></tr>
+<tr><th scope="row">a permanent job / a steady job</th><td>Permanent: a position with no planned end date. Steady: regular, reliable employment.</td><td>Security and regular work.</td></tr>
+<tr><th scope="row">a dead-end job</th><td>A job with little or no chance to progress.</td><td>Few opportunities to move forward.</td></tr>
+<tr><th scope="row">apply for a job / offer someone a job</th><td>You apply when you ask to be considered. An employer offers a job to the person they want.</td><td>Applying and receiving an offer are different steps.</td></tr>
+<tr><th scope="row">embark on a career / have a career in</th><td>Embark on means start. Use in for the field: have a career in medicine.</td><td>Starting a working life; naming the field.</td></tr>
+<tr><th scope="row">a promising career / a brilliant career / a glittering career</th><td>Promising: showing signs of future success. Brilliant or glittering: very successful and impressive.</td><td>Future promise is different from success already achieved.</td></tr>
+<tr><th scope="row">a career takes off / climb the career ladder</th><td>Takes off: begins to become very successful. Climb the career ladder: move into higher positions.</td><td>Growing success and progress.</td></tr>
+<tr><th scope="row">at the height of your career / at the peak of your career</th><td>At the most successful point in your working life.</td><td>The highest point.</td></tr>
+<tr><th scope="row">wreck someone's career / ruin someone's career</th><td>Seriously damage someone's working life and chances of success.</td><td>A serious negative effect.</td></tr>
+<tr><th scope="row">a career spanning ... / her career lasted ...</th><td>Both describe length: a career spanning thirty years; her career lasted thirty years.</td><td>A period of time, not the level of success.</td></tr>
+<tr><th scope="row">take on work / carry out work / complete work</th><td>Take on: agree to do it. Carry out: do it. Complete: finish it.</td><td>Accepting, doing and finishing tasks.</td></tr>
+<tr><th scope="row">supervise work / work closely with someone</th><td>Supervise: check or guide other people's work. Work closely with: cooperate with someone regularly.</td><td>Overseeing work or cooperating.</td></tr>
+<tr><th scope="row">available to start work</th><td>Free and ready to begin working.</td><td>When you can start.</td></tr>
+</tbody></table></div></section>
+<section class="grammar-reference" aria-labelledby="work-adverts-heading"><h3 id="work-adverts-heading">Reading job adverts</h3><div class="grammar-table-scroll"><table><caption>What the employer wants and what the job offers</caption><thead><tr><th scope="col">Phrase</th><th scope="col">Meaning</th><th scope="col">Remember</th></tr></thead><tbody>
+<tr><th scope="row">have a good knowledge of / have experience in</th><td>Know a subject well / have done that kind of work before.</td><td>A good knowledge of an industry; experience in sales.</td></tr>
+<tr><th scope="row">a good team player</th><td>Someone who works well with other people.</td><td>Cooperation, not simply being good at working alone.</td></tr>
+<tr><th scope="row">an integral part of a close team</th><td>An important member of a group whose members work well together.</td><td>Integral means necessary or important to the group.</td></tr>
+<tr><th scope="row">a stimulating working environment</th><td>A place of work that keeps you interested and makes you think.</td><td>The experience of working there.</td></tr>
+<tr><th scope="row">job satisfaction / generous benefits</th><td>Job satisfaction: feeling pleased with your work. Generous benefits: good rewards in addition to salary, such as a company car or holiday entitlement.</td><td>Enjoying the work and receiving extra rewards are different things.</td></tr>
+<tr><th scope="row">fill a vacancy / a vacancy must be filled</th><td>Find someone to take an open job. The job must be offered and accepted.</td><td>Receiving applications alone does not fill the vacancy.</td></tr>
+</tbody></table></div></section>
+<section class="grammar-reference" aria-labelledby="work-duties-heading"><h3 id="work-duties-heading">Everyday duties and changes</h3><div class="grammar-table-scroll"><table><caption>Keep the verb and the rest of the phrase together</caption><thead><tr><th scope="col">Phrase</th><th scope="col">Meaning</th><th scope="col">Example</th></tr></thead><tbody>
+<tr><th scope="row">take charge of</th><td>Become responsible for managing someone or something.</td><td>Rosa takes charge of the office when the manager is away.</td></tr>
+<tr><th scope="row">make appointments / keep your appointments</th><td>Arrange a time to meet / attend at the agreed time.</td><td>I make appointments for my manager and help her keep her appointments.</td></tr>
+<tr><th scope="row">answer the phone / field telephone calls</th><td>Answer: respond when it rings. Field calls: deal with calls yourself where possible and pass on those that need someone else's attention.</td><td>Ben fields telephone calls so the manager can finish her report.</td></tr>
+<tr><th scope="row">make reservations / make preparations / make photocopies / make a list</th><td>Book things in advance / get things ready / copy papers / write things down as separate items.</td><td>I made a list of the preparations, then made the hotel reservations.</td></tr>
+<tr><th scope="row">arrange meetings / give a presentation / take the minutes</th><td>Organise meetings / present information to an audience / write the official record of a meeting.</td><td>I arranged the meeting; Kim gave a presentation and Lee took the minutes.</td></tr>
+<tr><th scope="row">keep a record of</th><td>Save written information about something.</td><td>We keep a record of every customer request.</td></tr>
+<tr><th scope="row">set yourself targets / achieve your goals</th><td>Choose results to aim for / succeed in reaching the results you wanted.</td><td>She set herself targets for the year and achieved her goals.</td></tr>
+<tr><th scope="row">hand in your notice / take early retirement</th><td>Tell your employer you plan to leave / stop working before the usual retirement age.</td><td>He handed in his notice to take another job. He did not take early retirement.</td></tr>
+</tbody></table></div></section></details><p class="muted">Source: English Collocations in Use Intermediate, Unit 30: Work, pages 64-65.</p></section>`,
+    tasks: [
+      {
+        title: "Read the meaning",
+        intro: "Choose the phrase or explanation that matches the detail in focus.",
+        items: [
+          {prompt: "Mina earns less in her new role, but she feels that helping people makes her work worthwhile. Which phrase focuses on that feeling?", parts: [
+            {options: ["a lucrative job", "a fulfilling job", "a high-powered job"], answer: 1, explanation: "A fulfilling job gives personal satisfaction. Lucrative focuses on money, and high-powered on an important position. A job can have more than one of these qualities."}
+          ]},
+          {prompt: "The company wants Pavel to stay after the busy season. His new position has no planned end date. Which phrase describes this feature?", parts: [
+            {options: ["a demanding job", "a rewarding job", "a permanent job"], answer: 2, explanation: "Permanent describes a position with no planned end date. Demanding and rewarding describe other qualities, not the length of the position."}
+          ]},
+          {prompt: "Leila now makes decisions that affect the whole company. Which phrase highlights the importance of her position?", parts: [
+            {options: ["a high-powered job", "a steady job", "a lucrative job"], answer: 0, explanation: "High-powered describes an important job with influence or responsibility. The situation does not tell us how much Leila earns or how secure the position is."}
+          ]},
+          {prompt: "After one successful film, a little-known actor suddenly received offers from major studios. His career took off. What changed?", parts: [
+            {options: ["He began his very first job.", "He decided to stop working.", "His career began to become very successful."], answer: 2, explanation: "A career takes off when it starts becoming very successful. It does not have to be the beginning of someone's working life."}
+          ]},
+          {prompt: "Jo has just entered the profession. Her early work suggests that she will do very well, but she has not built a long record of success yet. Which description fits this stage?", parts: [
+            {options: ["a glittering career", "a promising career", "a career at its peak"], answer: 1, explanation: "Promising points to signs of future success. Glittering describes impressive success already achieved, while the peak is the most successful point."}
+          ]},
+          {prompt: "The pay is regular, but there is no chance to learn new skills or move into a higher position. Which phrase focuses on the lack of progress?", parts: [
+            {options: ["a dead-end job", "a demanding job", "a steady job"], answer: 0, explanation: "Dead-end describes a job with little chance to progress. Steady may also describe the regular employment, but it does not express the lack of opportunities."}
+          ]},
+          {prompt: "An article describes 'a career spanning five decades'. What does that phrase tell us?", parts: [
+            {options: ["The person reached the highest point of their career five times.", "The person changed careers every ten years.", "The career continued over a period of fifty years."], answer: 2, explanation: "Spanning describes the period covered. Five decades means fifty years; it does not say how many jobs the person had or when they were most successful."}
+          ]},
+          {prompt: "Ravi fields telephone calls for his manager. He answers routine questions himself and sends urgent matters to her. What is his role?", parts: [
+            {options: ["He writes the official record of each meeting.", "He deals with calls and passes on those needing his manager.", "He arranges a new appointment for every caller."], answer: 1, explanation: "Fielding telephone calls involves handling the calls you can deal with and passing on those that need the manager's attention. It means more than simply picking up the phone."}
+          ]}
+        ]
+      },
+      {
+        title: "Complete the collocations",
+        intro: "Choose the words that naturally complete each phrase. Each choice earns one point.",
+        items: [
+          {prompt: "I agreed to take on more ___ this month, but now I have too much to finish.", parts: [
+            {options: ["career", "job", "work"], answer: 2, explanation: "Take on work means agree to do tasks. Here, work describes the amount of activity, not one particular position or a person's working life."}
+          ]},
+          {prompt: "At the start of the year, we choose clear results to aim for. At the end, we check whether we succeeded.", parts: [
+            {label: "At the start: We ___ ourselves targets.", options: ["set", "make", "carry"], answer: 0, explanation: "Set yourself targets means decide what results you want to reach."},
+            {label: "At the end: We hope to ___ our goals.", options: ["take", "achieve", "give"], answer: 1, explanation: "Achieve your goals means succeed in reaching the results you wanted. Setting targets and achieving goals are different stages."}
+          ]},
+          {prompt: "Nora organises her manager's diary and reminds him to attend at the agreed times.", parts: [
+            {label: "She ___ appointments for him.", options: ["does", "makes", "takes"], answer: 1, explanation: "Make appointments means arrange agreed times for meetings or visits."},
+            {label: "She helps him ___ his appointments.", options: ["hold", "carry", "keep"], answer: 2, explanation: "Keep your appointments means attend them as agreed. Make is about arranging them; keep is about attending."}
+          ]},
+          {prompt: "I've accepted a new job, so tomorrow I'll ___ notice to my current employer.", parts: [
+            {options: ["hand in my", "hand on my", "hand up my"], answer: 0, explanation: "Hand in your notice means formally tell your employer that you plan to leave. The possessive changes with the person: my, your, her and so on."}
+          ]},
+          {prompt: "At Friday's meeting, I have to ___ a presentation about the new design.", parts: [
+            {options: ["take", "make up", "give"], answer: 2, explanation: "Give a presentation means present information to an audience. Preparing the presentation is a separate activity."}
+          ]},
+          {prompt: "Sam won't be presenting. His job is to ___ the minutes so we have an official record of the meeting.", parts: [
+            {options: ["do", "take", "give"], answer: 1, explanation: "Take the minutes means write the official record of what happens or is agreed at a meeting."}
+          ]},
+          {prompt: "The engineers are carrying out ___ on the new building this week.", parts: [
+            {options: ["work", "a career", "a vacancy"], answer: 0, explanation: "Carry out work means do the work. A career is a working life, and a vacancy is an open position."}
+          ]},
+          {prompt: "I've found an interesting position at the museum. I'm going to apply ___ the job this evening.", parts: [
+            {options: ["with", "in", "for"], answer: 2, explanation: "The phrase is apply for a job. Applying asks the employer to consider you; it does not mean you have received an offer."}
+          ]},
+          {prompt: "After finishing her training, Ana was ready to embark ___ a career in medicine.", parts: [
+            {options: ["in", "on", "for"], answer: 1, explanation: "Embark on a career means start a career. The field follows in: a career in medicine."}
+          ]},
+          {prompt: "The guests arrive tomorrow. We've booked the room, checked the equipment and ___ all the preparations.", parts: [
+            {options: ["made", "taken", "given"], answer: 0, explanation: "Make preparations means do what is needed to get ready for an event."}
+          ]}
+        ]
+      },
+      {
+        title: "Use it at work",
+        intro: "Read each workplace situation and choose the response that fits the information given.",
+        items: [
+          {prompt: "An advert asks for someone available to start work within three weeks. These candidates have the same skills and experience. Who meets the start-date requirement?", parts: [
+            {options: ["A candidate who can start after one month.", "A candidate who is available to start work in two weeks.", "A candidate who can start after three months."], answer: 1, explanation: "Two weeks is within the three-week limit. Available to start work describes when someone is free to begin. This answer concerns the start date only."}
+          ]},
+          {prompt: "The salary is the same at two companies. One also offers a company car and more paid holiday. Which statement describes that difference?", parts: [
+            {options: ["It offers greater job satisfaction.", "It offers a more promising career.", "It offers more generous benefits."], answer: 2, explanation: "Benefits are rewards in addition to salary, such as a company car or holiday entitlement. Those extras do not by themselves prove that the work is satisfying or offers better career progress."}
+          ]},
+          {prompt: "Eli leaves a well-paid job for one with lower pay because the new work feels more meaningful. Which sentence keeps the contrast between money and satisfaction?", parts: [
+            {options: ["He left a lucrative job for a more rewarding one.", "He left a rewarding job because he wanted a more lucrative one.", "He left a dead-end job because the new job paid more."], answer: 0, explanation: "Lucrative focuses on earning money, while rewarding focuses on satisfaction. The other options change the reason for Eli's decision or add unsupported information."}
+          ]},
+          {prompt: "A colleague says, 'I've handed in my notice. Next month I'm joining a smaller company.' What can you safely conclude?", parts: [
+            {options: ["The colleague is taking early retirement.", "The colleague has told the current employer they plan to leave.", "The current employer has ruined the colleague's career."], answer: 1, explanation: "Hand in your notice means inform your employer that you plan to stop working there. The colleague is changing jobs, not retiring, and nothing here tells us their career has been damaged."}
+          ]},
+          {prompt: "A manager says, 'We have filled the vacancy.' Which event matches that statement?", parts: [
+            {options: ["Several people have sent applications.", "The team has written a job advert.", "The company has offered someone the job and that person has accepted."], answer: 2, explanation: "A vacancy is filled when the job has been offered and accepted. Advertising the position or receiving applications does not complete that process."}
+          ]},
+          {prompt: "The advert asks for a good team player who will become an integral part of a close team. Which interview answer gives the most relevant evidence?", parts: [
+            {options: ["I work closely with colleagues, share information and help the group complete its work.", "I prefer to make every decision alone and avoid discussing my work with colleagues.", "My main aim is to find a lucrative job, whatever the team is like."], answer: 0, explanation: "A good team player cooperates well with others. Working closely with colleagues supports that claim. The other answers do not show cooperation."}
+          ]},
+          {prompt: "Tara checks the team's work, answers questions and makes sure tasks are done properly. She is describing her responsibility for other people's work. Which phrase is most precise?", parts: [
+            {options: ["I take on extra work.", "I supervise the team's work.", "I complete my own work."], answer: 1, explanation: "Supervise work means oversee or guide it. Taking on extra work is accepting more tasks; completing your own work is finishing your personal tasks."}
+          ]},
+          {prompt: "Kai wants interesting tasks and new ideas to think about each day. The pay and benefits are already suitable. What should Kai ask about next?", parts: [
+            {options: ["Whether the job offers more generous benefits.", "Whether the vacancy has already been filled.", "Whether the company offers a stimulating working environment."], answer: 2, explanation: "A stimulating working environment keeps people interested and makes them think. That matches Kai's next concern; the pay and benefits have already been considered."}
+          ]}
+        ]
+      },
+      {
+        title: "Write about work",
+        intro: "Write a short response to each prompt. You may invent details. Your teacher reviews the writing; possible answers appear after submission.",
+        items: [
+          {prompt: "Write a 4-5 sentence message applying for a job. Explain what you know, what you have done before, how you work with others and when you can start. Use have a good knowledge of, have experience in, a good team player and available to start work. Change the forms where needed.", criterion: "Does the message use all four target expressions naturally, with of and in followed by suitable information? Are the claims connected to a plausible job? Is the start date clear? Accept invented experience, different fields and correct changes in tense or person; assess the collocations rather than the applicant's real qualifications.", model: "I'd like to apply for the job in your sales team. I have a good knowledge of the fashion industry. I also have experience in sales at a small shop. I'm a good team player and enjoy helping colleagues. I'm available to start work in two weeks."},
+          {prompt: "Write a 4-5 sentence update to a manager about preparations for a meeting. Use at least four of these phrases: arrange meetings, make preparations, make reservations, make photocopies, take the minutes, keep a record of. Make clear what is ready and what you or a colleague will do next.", criterion: "Are at least four listed collocations used with the right verbs and clear meanings? Does take the minutes refer to the official meeting record, and does keep a record of have a clear object if used? Are completed preparations and next steps easy to follow? Accept singular forms, changed tenses and other natural variations.", model: "I've arranged the meeting for Friday and made a reservation at the hotel. I've also made photocopies of the papers everyone needs. I'll finish the other preparations tomorrow. During the meeting, Jo will take the minutes. I'll keep a record of any requests we receive afterwards."},
+          {prompt: "You want to leave a dead-end job. You have two offers: one pays very well but needs long hours; the other feels more meaningful and offers a chance to progress. Write 4-5 sentences explaining your choice. Use dead-end job and at least three more phrases from the reference, including one about money or satisfaction and one about career progress.", criterion: "Does the response use dead-end job plus at least three other source collocations accurately? Is there a clear distinction between pay, satisfaction and career opportunities? Is a career phrase such as climb the career ladder, embark on a career or a promising career used with a suitable meaning? Does the chosen offer fit the reasons? Either choice is acceptable; do not require personal satisfaction to be more important than pay.", model: "I want to leave my dead-end job because there is no chance to progress. The first offer is a lucrative job, but the hours would be difficult for me. I would choose the more fulfilling job instead. It would also give me a chance to climb the career ladder. I'll hand in my notice once I've accepted the offer."}
+        ]
+      }
+    ]
   }
 ];
